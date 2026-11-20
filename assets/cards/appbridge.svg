@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-labelledby="t d">
+  <title id="t">AppBridge</title>
+  <desc id="d">Portability engine. Run and convert apps across Linux, Windows and macOS with static inspection and reproducible bundles. Rust CLI &amp; SDK.</desc>
+  <rect width="600" height="270" rx="12" fill="#232849"/>
+  <rect x="0.5" y="0.5" width="599" height="269" rx="11.5" fill="none" stroke="#7C8CC4" stroke-opacity="0.35"/>
+  <circle cx="84" cy="42" r="0.8" fill="#F1E9D2" opacity="0.55"/>
+  <circle cx="192" cy="24" r="1.0" fill="#F1E9D2" opacity="0.48"/>
+  <circle cx="318" cy="48" r="0.7" fill="#F1E9D2" opacity="0.62"/>
+  <circle cx="412" cy="28" r="1.1" fill="#F1E9D2" opacity="0.52"/>
+  <circle cx="564" cy="142" r="0.8" fill="#F1E9D2" opacity="0.44"/>
+  <circle cx="436" cy="184" r="0.9" fill="#F1E9D2" opacity="0.38"/>
+  <circle cx="246" cy="204" r="0.7" fill="#F1E9D2" opacity="0.46"/>
+  <circle cx="58" cy="238" r="0.9" fill="#F1E9D2" opacity="0.35"/>
+  <circle cx="378" cy="116" r="0.8" fill="#F1E9D2" opacity="0.60"/>
+  <circle cx="540" cy="202" r="1.0" fill="#F1E9D2" opacity="0.50"/>
+  <line x1="468" y1="54" x2="496" y2="38" stroke="#7C8CC4" stroke-width="1" opacity="0.75"/>
+  <line x1="496" y1="38" x2="526" y2="62" stroke="#7C8CC4" stroke-width="1" opacity="0.75"/>
+  <line x1="526" y1="62" x2="554" y2="44" stroke="#7C8CC4" stroke-width="1" opacity="0.75"/>
+  <circle cx="468" cy="54" r="1.9" fill="#F1E9D2"/>
+  <circle cx="496" cy="38" r="2.7" fill="#E8B730"/>
+  <circle cx="526" cy="62" r="1.9" fill="#F1E9D2"/>
+  <circle cx="554" cy="44" r="1.9" fill="#F1E9D2"/>
+  <text x="36" y="66" fill="#A9AECB" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:18px">Portability engine</text>
+  <text x="34" y="108" fill="#F1E9D2" style="font-family:'EB Garamond',Garamond,Georgia,serif;font-style:italic;font-size:40px">AppBridge</text>
+  <text x="36" y="152" fill="#F1E9D2" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:20px">Run and convert apps across Linux, Windows</text>
+  <text x="36" y="182" fill="#F1E9D2" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:20px">and macOS with pre-flight safety checks.</text>
+  <line x1="36" y1="218" x2="564" y2="218" stroke="#7C8CC4" stroke-opacity="0.3"/>
+  <text x="36" y="246" fill="#A9AECB" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:17px">Rust CLI &amp; SDK · v0.2</text>
+  <text x="564" y="246" text-anchor="end" fill="#E8B730" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-weight:700;font-size:17px">Featured in This Week in Rust</text>
+</svg>
