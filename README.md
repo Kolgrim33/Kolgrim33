@@ -19,7 +19,7 @@ Code I've sent to projects other people maintain.
 |---|---|---|
 | [Linux kernel](https://patchew.org/linux/20261025190322.449324-1-mashikiselby@gmail.com/) | Fix a `device_node` reference leak in `tegra186_mc_probe_device()`, NVIDIA Tegra memory-controller driver | Accepted by maintainer Krzysztof Kozlowski into the memory-controller tree |
 | [rust-lang/rust #165518](https://github.com/rust-lang/rust/pull/165518) | Style guide: remove the rule that `extern` items must spell out their ABI, following a Style Team decision | Merged |
-| [rust-lang/rust #165618](https://github.com/rust-lang/rust/pull/165618) | Implement `RangeIntersect` on `core::range` types | Open |
+| [rust-lang/rust #165618](https://github.com/rust-lang/rust/pull/165618) | Implement `RangeIntersect` on `core::range` types | Merged |
 | [rust-lang/rust #165619](https://github.com/rust-lang/rust/pull/165619) | Support boolean expressions in `is_*_feature_detected!` | Open |
 
 ## Featured — AppBridge
