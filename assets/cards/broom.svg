@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-labelledby="t d">
+  <title id="t">broom</title>
+  <desc id="d">ZERO-DEP RUST CLI. Blazing-fast Rust utility that finds and sweeps stale build artifacts &amp; dev caches.</desc>
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07100B"/>
+      <stop offset="100%" stop-color="#0B1911"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="260" rx="12" fill="url(#cbg)"/>
+  <rect x="0.75" y="0.75" width="598.5" height="258.5" rx="11.25" fill="none" stroke="#39FF88" stroke-opacity="0.38" stroke-width="1.5"/>
+  <!-- Top accent bar -->
+  <rect x="28" y="0" width="90" height="3" rx="1.5" fill="#39FF88"/>
+  <text x="132" y="74" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x36</text><text x="349" y="239" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x24</text><text x="228" y="101" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x26</text><text x="400" y="208" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xFC</text><text x="523" y="162" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x72</text><text x="437" y="152" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x77</text><text x="365" y="208" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x7D</text><text x="81" y="185" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x51</text><text x="82" y="83" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x93</text><text x="54" y="170" fill="#39FF88" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x86</text>
+  <line x1="460" y1="36" x2="492" y2="54" stroke="#39FF88" stroke-width="1.2" opacity="0.55"/><line x1="492" y1="54" x2="524" y2="36" stroke="#39FF88" stroke-width="1.2" opacity="0.55"/><line x1="524" y1="36" x2="556" y2="54" stroke="#39FF88" stroke-width="1.2" opacity="0.55"/><circle cx="460" cy="36" r="2.2" fill="#39FF88" opacity="0.9"/><circle cx="492" cy="54" r="3.2" fill="#39FF88" opacity="0.9"/><circle cx="524" cy="36" r="2.2" fill="#39FF88" opacity="0.9"/><circle cx="556" cy="54" r="2.2" fill="#39FF88" opacity="0.9"/>
+
+  <!-- Tag pill -->
+  <text x="32" y="48" fill="#39FF88" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="13" font-weight="700" letter-spacing="1">[ ZERO-DEP RUST CLI ]</text>
+
+  <!-- Title -->
+  <text x="32" y="96" fill="#ECFDF5" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="30" font-weight="700">broom</text>
+
+  <!-- Description -->
+  <text x="32" y="138" fill="#A7F3D0" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="15.5">Blazing-fast Rust utility that finds and</text>
+  <text x="32" y="164" fill="#A7F3D0" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="15.5">sweeps stale build artifacts &amp; dev caches.</text>
+
+  <!-- Divider -->
+  <line x1="32" y1="200" x2="568" y2="200" stroke="#39FF88" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Footer -->
+  <text x="32" y="230" fill="#6EE7B7" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="13.5">Rust · Zero Dependencies</text>
+  <text x="568" y="230" text-anchor="end" fill="#00FF66" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="13.5" font-weight="700">Trendshift · 7★ Top Repo</text>
+</svg>

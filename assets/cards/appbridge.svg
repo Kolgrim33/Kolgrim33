@@ -1,30 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-labelledby="t d">
   <title id="t">AppBridge</title>
-  <desc id="d">Portability engine. Run and convert apps across Linux, Windows and macOS with static inspection and reproducible bundles. Rust CLI &amp; SDK.</desc>
-  <rect width="600" height="270" rx="12" fill="#232849"/>
-  <rect x="0.5" y="0.5" width="599" height="269" rx="11.5" fill="none" stroke="#7C8CC4" stroke-opacity="0.35"/>
-  <circle cx="84" cy="42" r="0.8" fill="#F1E9D2" opacity="0.55"/>
-  <circle cx="192" cy="24" r="1.0" fill="#F1E9D2" opacity="0.48"/>
-  <circle cx="318" cy="48" r="0.7" fill="#F1E9D2" opacity="0.62"/>
-  <circle cx="412" cy="28" r="1.1" fill="#F1E9D2" opacity="0.52"/>
-  <circle cx="564" cy="142" r="0.8" fill="#F1E9D2" opacity="0.44"/>
-  <circle cx="436" cy="184" r="0.9" fill="#F1E9D2" opacity="0.38"/>
-  <circle cx="246" cy="204" r="0.7" fill="#F1E9D2" opacity="0.46"/>
-  <circle cx="58" cy="238" r="0.9" fill="#F1E9D2" opacity="0.35"/>
-  <circle cx="378" cy="116" r="0.8" fill="#F1E9D2" opacity="0.60"/>
-  <circle cx="540" cy="202" r="1.0" fill="#F1E9D2" opacity="0.50"/>
-  <line x1="468" y1="54" x2="496" y2="38" stroke="#7C8CC4" stroke-width="1" opacity="0.75"/>
-  <line x1="496" y1="38" x2="526" y2="62" stroke="#7C8CC4" stroke-width="1" opacity="0.75"/>
-  <line x1="526" y1="62" x2="554" y2="44" stroke="#7C8CC4" stroke-width="1" opacity="0.75"/>
-  <circle cx="468" cy="54" r="1.9" fill="#F1E9D2"/>
-  <circle cx="496" cy="38" r="2.7" fill="#E8B730"/>
-  <circle cx="526" cy="62" r="1.9" fill="#F1E9D2"/>
-  <circle cx="554" cy="44" r="1.9" fill="#F1E9D2"/>
-  <text x="36" y="66" fill="#A9AECB" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:18px">Portability engine</text>
-  <text x="34" y="108" fill="#F1E9D2" style="font-family:'EB Garamond',Garamond,Georgia,serif;font-style:italic;font-size:40px">AppBridge</text>
-  <text x="36" y="152" fill="#F1E9D2" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:20px">Run and convert apps across Linux, Windows</text>
-  <text x="36" y="182" fill="#F1E9D2" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:20px">and macOS with pre-flight safety checks.</text>
-  <line x1="36" y1="218" x2="564" y2="218" stroke="#7C8CC4" stroke-opacity="0.3"/>
-  <text x="36" y="246" fill="#A9AECB" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-size:17px">Rust CLI &amp; SDK · v0.2</text>
-  <text x="564" y="246" text-anchor="end" fill="#E8B730" style="font-family:Inter,'Atkinson Hyperlegible',system-ui,sans-serif;font-weight:700;font-size:17px">Featured in This Week in Rust</text>
+  <desc id="d">PORTABILITY ENGINE. Run &amp; convert binaries across Linux, Windows and macOS with static ELF/dep verification.</desc>
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07100B"/>
+      <stop offset="100%" stop-color="#0B1911"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="260" rx="12" fill="url(#cbg)"/>
+  <rect x="0.75" y="0.75" width="598.5" height="258.5" rx="11.25" fill="none" stroke="#00FF66" stroke-opacity="0.38" stroke-width="1.5"/>
+  <!-- Top accent bar -->
+  <rect x="28" y="0" width="90" height="3" rx="1.5" fill="#00FF66"/>
+  <text x="183" y="86" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x16</text><text x="497" y="71" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xC3</text><text x="163" y="213" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xB6</text><text x="393" y="226" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xF3</text><text x="121" y="83" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x54</text><text x="90" y="105" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xA9</text><text x="223" y="165" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xBF</text><text x="480" y="205" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xF2</text><text x="89" y="171" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0xF1</text><text x="61" y="174" fill="#00FF66" opacity="0.06" font-family="Fira Code,Hack,monospace" font-size="11">0x53</text>
+  <line x1="460" y1="36" x2="492" y2="54" stroke="#00FF66" stroke-width="1.2" opacity="0.55"/><line x1="492" y1="54" x2="524" y2="36" stroke="#00FF66" stroke-width="1.2" opacity="0.55"/><line x1="524" y1="36" x2="556" y2="54" stroke="#00FF66" stroke-width="1.2" opacity="0.55"/><circle cx="460" cy="36" r="2.2" fill="#00FF66" opacity="0.9"/><circle cx="492" cy="54" r="3.2" fill="#00FF66" opacity="0.9"/><circle cx="524" cy="36" r="2.2" fill="#00FF66" opacity="0.9"/><circle cx="556" cy="54" r="2.2" fill="#00FF66" opacity="0.9"/>
+
+  <!-- Tag pill -->
+  <text x="32" y="48" fill="#00FF66" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="13" font-weight="700" letter-spacing="1">[ PORTABILITY ENGINE ]</text>
+
+  <!-- Title -->
+  <text x="32" y="96" fill="#ECFDF5" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="30" font-weight="700">AppBridge</text>
+
+  <!-- Description -->
+  <text x="32" y="138" fill="#A7F3D0" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="15.5">Run &amp; convert binaries across Linux, Windows</text>
+  <text x="32" y="164" fill="#A7F3D0" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="15.5">and macOS with static ELF/dep verification.</text>
+
+  <!-- Divider -->
+  <line x1="32" y1="200" x2="568" y2="200" stroke="#00FF66" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Footer -->
+  <text x="32" y="230" fill="#6EE7B7" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="13.5">Rust CLI &amp; SDK · v0.2</text>
+  <text x="568" y="230" text-anchor="end" fill="#39FF88" font-family="Fira Code,Hack,JetBrains Mono,monospace" font-size="13.5" font-weight="700">This Week in Rust #678</text>
 </svg>
