@@ -4,23 +4,27 @@ I'm a software engineer at the Zimbabwean Astronomical Society, a student at the
 
 Most of what I build sits close to the operating system: a Linux distribution, a universal app portability engine in Rust, a privacy browser, terminal tools, and research on what language models can learn about people who think they are anonymous.
 
-## Upstream — Linux Kernel & Rust
+## Upstream — Linux Kernel, Rust & Open Source
 
 Code I've sent to projects other people maintain.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://patchew.org/linux/20261025190322.449324-1-mashikiselby@gmail.com/"><img src="assets/gifs/linux-kernel.gif" width="100%" alt="Linux Kernel patch: fix device_node leak in tegra186_mc_probe_device() — accepted into memory-controller tree"></a></td>
-    <td width="50%"><a href="https://github.com/rust-lang/rust/pull/165518"><img src="assets/gifs/rust-upstream.gif" width="100%" alt="rust-lang/rust upstream contributions: merged PR #165518 plus open core::range and cfg feature PRs"></a></td>
+    <td width="50%"><a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=21250426a8469d3bc43c2f0c69ed5497ee9ff7d4"><img src="assets/gifs/linux-kernel.gif" width="100%" alt="Linux Kernel patches: merged into mainline and linux-next"></a></td>
+    <td width="50%"><a href="https://github.com/rust-lang/rust/pull/165518"><img src="assets/gifs/rust-upstream.gif" width="100%" alt="rust-lang/rust upstream contributions: merged PRs #165518 and #165618 plus open compiler and bootstrap PRs"></a></td>
   </tr>
 </table>
 
 | Project | Contribution | Status |
 |---|---|---|
-| [Linux kernel](https://patchew.org/linux/20261025190322.449324-1-mashikiselby@gmail.com/) | Fix a `device_node` reference leak in `tegra186_mc_probe_device()`, NVIDIA Tegra memory-controller driver | Accepted by maintainer Krzysztof Kozlowski into the memory-controller tree |
+| [Linux kernel (`21250426a846`)](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=21250426a8469d3bc43c2f0c69ed5497ee9ff7d4) | Fix `device_node` reference leak in `tegra186_mc_probe_device()`, NVIDIA Tegra memory-controller driver | Merged in mainline (`torvalds/linux`; backporting to `7.3-stable` & `6.18-stable` LTS) |
+| [Linux kernel (`0d4315a5c8e7`)](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/commit/?id=0d4315a5c8e70f5e59088eec1b4542d112bddb92) | Fix `fwnode_handle` leaks in `npcm7xx_gpio_of()` and `npcm8xx_gpio_fw()`, Nuvoton pinctrl driver | Merged in `linux-next` |
+| [Linux kernel (`be777629f979`)](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/commit/?id=be777629f979be639384d5d9dbca47b9ccebc7df) | Fix `device_node` leak when attaching node to changeset fails in `of: overlay` | Merged in `linux-next` |
 | [rust-lang/rust #165518](https://github.com/rust-lang/rust/pull/165518) | Style guide: remove the rule that `extern` items must spell out their ABI, following a Style Team decision | Merged |
 | [rust-lang/rust #165618](https://github.com/rust-lang/rust/pull/165618) | Implement `RangeIntersect` on `core::range` types | Merged |
+| [hyprwm/hyprlock #1105](https://github.com/hyprwm/hyprlock/pull/1105) | Ignore null textures in `unload()` and unload label/image resources by `resourceID` | Merged |
 | [rust-lang/rust #165619](https://github.com/rust-lang/rust/pull/165619) | Support boolean expressions in `is_*_feature_detected!` | Open |
+| [rust-lang/rust #166573](https://github.com/rust-lang/rust/pull/166573) | Bootstrap: don't symlink `rustc-src` into stage0 sysroot | Open |
 
 ## Featured — AppBridge
 
@@ -53,6 +57,7 @@ Source: [AppBridge](https://github.com/Kolgrim33/appbridge), [OmegaOS](https://g
 
 **Rust**
 - [appbridge](https://github.com/Kolgrim33/appbridge), universal application portability engine for running and converting software across Linux, Windows and macOS
+- [broom](https://github.com/Kolgrim33/broom), zero-dependency Rust CLI to find and sweep stale build artifacts and dev caches
 - [netscope](https://github.com/Kolgrim33/netscope), a Rust terminal app that shows your interfaces, routes and devices as a graph
 - [omega-lang](https://github.com/Kolgrim33/omega-lang), a small language for security scripting
 - [linux_replay](https://github.com/Kolgrim33/linux_replay), a timeline of your Linux setup from system logs and package history
@@ -77,7 +82,7 @@ Source: [AppBridge](https://github.com/Kolgrim33/appbridge), [OmegaOS](https://g
 ## Experience
 
 - **Software Engineer**, Zimbabwean Astronomical Society, Oct 2026 to now
-- **Rust contributor**, rust-lang/rust, Aug 2026 to now
+- **Linux kernel & Rust contributor**, `torvalds/linux` & `rust-lang/rust`, Aug 2026 to now
 - **Linux Instructor**, Cisco Networking Academy, Jun 2026 to now
 - **AI Research**, Algoverse
 - **Student**, National University of Science and Technology
