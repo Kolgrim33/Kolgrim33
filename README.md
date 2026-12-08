@@ -14,7 +14,7 @@
 
 ```text
 kolgrim@harare:~$ whoami
-Selby Mashiki (Kolgrim33) — Software Engineer @ Zimbabwean Astronomical Society
+Selby Mashiki (Kolgrim33) — Senior Software Engineer @ micro1 · Software Engineer @ Zimbabwean Astronomical Society
 Linux Instructor @ Cisco Networking Academy · AI Research @ Algoverse · BSc IMT @ NUST
 Focus: Linux kernel, Rust, LibreOffice (C++20 / rust_uno), offline-first security & defensive AI
 ```
@@ -133,6 +133,7 @@ Focus: Linux kernel, Rust, LibreOffice (C++20 / rust_uno), offline-first securit
 
 ## `[ 0x05 ]` Experience & Stack
 
+- **Senior Software Engineer**, micro1 — *present*
 - **Software Engineer**, Zimbabwean Astronomical Society (`ZAS`) — *Oct 2026 – present*
 - **Upstream Contributor**, `torvalds/linux`, `rust-lang/rust`, `LibreOffice`, `hyprwm/hyprlock` — *Aug 2026 – present*
 - **Linux Instructor**, Cisco Networking Academy — *Jun 2026 – present*
